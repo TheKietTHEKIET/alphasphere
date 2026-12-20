@@ -1,0 +1,31 @@
+# Environment variables (NEVER commit real keys)
+.env
+.env.local
+.env.sample
+
+# Local planning notes (keep out of public repo)
+IMPLEMENTATION_PLAN.md
+
+# Scraped / generated local data
+data/
+*.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
