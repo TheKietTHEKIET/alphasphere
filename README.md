@@ -22,4 +22,8 @@ python -m src.vector_store
 
 After the first upload, copy the printed resource name (`fileSearchStores/...`) into `FILE_SEARCH_STORE_NAME` in `.env` so subsequent runs target the same store.
 
-*(Sections for `main.py` / Docker, daily job logs, tests, and assistant screenshot will be completed in Steps 3–5.)*
+## Daily Job & Logs
+
+- **Daily Job Logs (Public Gist):** https://gist.github.com/TheKietTHEKIET/529f4776112dee0530330c3091c217dd
+
+*(Sections for `main.py` / Docker, tests, and assistant screenshot will be completed in Steps 4–5.)*
