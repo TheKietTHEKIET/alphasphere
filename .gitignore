@@ -1,7 +1,6 @@
 # Environment variables (NEVER commit real keys)
 .env
 .env.local
-.env.sample
 
 # Local planning notes (keep out of public repo)
 IMPLEMENTATION_PLAN.md
