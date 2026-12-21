@@ -1,0 +1,15 @@
+.git
+.gitignore
+.venv
+venv
+env
+.env
+.env.*
+!.env.sample
+__pycache__
+*.pyc
+.pytest_cache
+data
+docs
+tests
+IMPLEMENTATION_PLAN.md
